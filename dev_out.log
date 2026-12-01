@@ -34,3 +34,5 @@ Are they installed?
     at file:///D:/techieball/opensourced-master/node_modules/.pnpm/vite@7.3.8_@types+node@22.2_dc66082e504619e6600e728b065738b5/node_modules/vite/dist/node/chunks/config.js:32155:33
     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
     at async file:///D:/techieball/opensourced-master/node_modules/.pnpm/vite@7.3.8_@types+node@22.2_dc66082e504619e6600e728b065738b5/node_modules/vite/dist/node/chunks/config.js:34361:15
+4:57:04 PM [vite] changed tsconfig file detected: D:/techieball/opensourced-master/Jithin-Narayanan/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+4:57:25 PM [vite] changed tsconfig file detected: D:/techieball/opensourced-master/Jithin-Narayanan/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
